@@ -1,5 +1,5 @@
 ## setIPFSFolderHash
-POST：`https://example.com/v1/upload/setIPFSFolderHash`
+POST：`https://rehentai.work/v1/upload/setIPFSFolderHash`
 
 此端口用于上传 IPFS 文件夹的 Hash 信息。
 
@@ -23,6 +23,7 @@ gid 和 id 必须提供一个以定位作品。
 ```
 
 Response：
+
 code： 200
 
 ```javascript
@@ -32,7 +33,7 @@ code： 200
 ```
 
 ## update_image_hash
-POST：`https://example.com/v1/upload/setIPFSFolderHash`
+POST：`https://rehentai.work/v1/upload/setIPFSFolderHash`
 
 此端口用于上传作品图片列表的 IPFS Hash 信息。
 
@@ -57,6 +58,7 @@ Request Body:
 ```
 
 Response：
+
 code： 200
 
 ```javascript
